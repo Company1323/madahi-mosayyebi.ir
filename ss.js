@@ -185,7 +185,6 @@ document.addEventListener("DOMContentLoaded", () => {
                 return;
             }
 
-            alert("مرحله تکمیل اطلاعات سفارش هنوز پیاده‌سازی نشده است.");
 
         });
     }

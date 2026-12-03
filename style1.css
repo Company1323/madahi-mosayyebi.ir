@@ -952,43 +952,32 @@ body::before {
 
 }
 
-
 .book-img {
-
     display: flex;
-
     justify-content: center;
-
     margin-bottom: 20px;
-
 }
 
-
 .book-img img {
+    width: 200px;
+    height: auto;
+    max-height: 300px;
 
-    width: 260px;
-    height: 260px;
-
-    object-fit: cover;
+    object-fit: contain;
 
     cursor: pointer;
-
     border-radius: 12px;
 
     transition:
         transform 0.3s ease,
         box-shadow 0.3s ease;
-
 }
 
-
 .book-img img:hover {
-
     transform: scale(1.05);
 
     box-shadow:
         0 15px 35px rgba(0, 0, 0, 0.5);
-
 }
 
 
